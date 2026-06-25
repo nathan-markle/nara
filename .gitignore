@@ -1,0 +1,5 @@
+# --- Ignore compilation targets --- #
+/target
+
+# --- Ignore Cargo.lock file --- #
+Cargo.lock

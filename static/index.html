@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nara — Your Vehicle, Fully Documented</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">Na<span>ra</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="dashboard.html" class="btn btn-ghost">Sign in</a>
+        <a href="dashboard.html" class="btn btn-accent">Get started</a>
+      </div>
+      <button class="nav-burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="dashboard.html" class="btn btn-accent" style="margin-top:8px;">Get started</a>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge reveal">Vehicle intelligence platform</div>
+        <h1 class="hero-heading reveal delay-1">
+          Everything about<br />
+          your vehicle,<br />
+          <em>in one place.</em>
+        </h1>
+        <p class="hero-sub reveal delay-2">
+          Service records, documents, VIN history, and reminders — 
+          all secured and accessible anywhere. Keeping track so you don't have to.
+        </p>
+        <div class="hero-actions reveal delay-3">
+          <a href="dashboard.html" class="btn btn-primary-lg">Access your portal</a>
+          <a href="#how" class="btn btn-outline-lg">See how it works</a>
+        </div>
+        <div class="hero-stats reveal delay-4">
+          <div class="hstat">
+            <span class="hstat-num">124k</span>
+            <span class="hstat-label">Vehicles tracked</span>
+          </div>
+          <div class="hstat-divider"></div>
+          <div class="hstat">
+            <span class="hstat-num">98%</span>
+            <span class="hstat-label">Uptime guarantee</span>
+          </div>
+          <div class="hstat-divider"></div>
+          <div class="hstat">
+            <span class="hstat-num">4.9★</span>
+            <span class="hstat-label">Average rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal delay-2">
+        <div class="hero-card-wrap">
+          <div class="hero-card card-vehicle">
+            <div class="hc-label">Your vehicle</div>
+            <div class="hc-make">Toyota Camry</div>
+            <div class="hc-year">2021 · Midnight Black · AWD</div>
+            <div class="hc-grid">
+              <div class="hc-stat"><span class="hc-stat-l">VIN</span><span class="hc-stat-v mono">4T1BF1FK0MU123456</span></div>
+              <div class="hc-stat"><span class="hc-stat-l">Mileage</span><span class="hc-stat-v">38,240 mi</span></div>
+              <div class="hc-stat"><span class="hc-stat-l">Last service</span><span class="hc-stat-v">Mar 15, 2025</span></div>
+              <div class="hc-stat"><span class="hc-stat-l">Status</span><span class="hc-stat-v status-ok">● Active</span></div>
+            </div>
+          </div>
+          <div class="hero-card card-service">
+            <div class="hc-label">Next service</div>
+            <div class="hc-service-row">
+              <div class="hc-service-icon">🔧</div>
+              <div>
+                <div class="hc-service-name">Oil change + tire rotation</div>
+                <div class="hc-service-sub">Due in 1,760 miles · ~July 2025</div>
+              </div>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:68%"></div></div>
+            <div class="progress-labels"><span>Last: 36,480 mi</span><span>Next: 40,000 mi</span></div>
+          </div>
+          <div class="hero-card card-docs floating">
+            <div class="hc-label">Documents</div>
+            <div class="hc-doc-row"><span class="doc-icon pdf">PDF</span><span>Registration_2025.pdf</span></div>
+            <div class="hc-doc-row"><span class="doc-icon pdf">PDF</span><span>Insurance_Certificate.pdf</span></div>
+            <div class="hc-doc-row"><span class="doc-icon img">IMG</span><span>Damage_photo_front.jpg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint reveal delay-4">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ LOGO BAR ═══ -->
+  <section class="logobar">
+    <div class="container">
+      <p class="logobar-label">Trusted by drivers at</p>
+      <div class="logobar-logos">
+        <span>AutoNation</span>
+        <span>CarMax</span>
+        <span>Penske</span>
+        <span>Firestone</span>
+        <span>Midas</span>
+        <span>Valvoline</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FEATURES ═══ -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What you get</div>
+        <h2 class="section-heading">Everything about your vehicle,<br /><em>all in one place.</em></h2>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feat-card feat-large scroll-reveal">
+          <div class="feat-icon-wrap accent">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="7" width="22" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="20" r="3" fill="currentColor"/><circle cx="20" cy="20" r="3" fill="currentColor"/><rect x="9" y="9" width="10" height="6" rx="1.5" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Complete vehicle profile</h3>
+          <p>Make, model, VIN, color, mileage — every critical data point about your vehicle stored and accessible at a glance. Supports multiple vehicles under one account.</p>
+          <div class="feat-mini-ui">
+            <div class="fmu-row"><span class="fmu-label">Make</span><span class="fmu-val">Toyota</span></div>
+            <div class="fmu-row"><span class="fmu-label">Model</span><span class="fmu-val">Camry XSE</span></div>
+            <div class="fmu-row"><span class="fmu-label">VIN</span><span class="fmu-val mono small">4T1BF1FK0MU1234</span></div>
+          </div>
+        </div>
+
+        <div class="feat-card scroll-reveal delay-1">
+          <div class="feat-icon-wrap teal">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 8h16M6 14h10M6 20h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="22" cy="20" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M20.5 20l1 1 2-2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Full service history</h3>
+          <p>Log every oil change, inspection, and repair. Track costs and mileage over time with a clean, searchable timeline.</p>
+        </div>
+
+        <div class="feat-card scroll-reveal delay-2">
+          <div class="feat-icon-wrap amber">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4v4M14 20v4M4 14h4M20 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>Smart reminders</h3>
+          <p>Get notified before your next service interval, registration renewal, or insurance expiry — never miss a deadline again.</p>
+        </div>
+
+        <div class="feat-card scroll-reveal delay-1">
+          <div class="feat-icon-wrap coral">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M8 4h8l6 6v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.8"/><path d="M16 4v6h6" stroke="currentColor" stroke-width="1.6"/><path d="M11 17l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Document vault</h3>
+          <p>Upload registration, insurance, service invoices, and photos. Drag-and-drop storage with instant access from any device.</p>
+        </div>
+
+        <div class="feat-card feat-large scroll-reveal delay-2">
+          <div class="feat-icon-wrap navy">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3L4 8v6c0 5.25 4.33 10.16 10 11.34C20 24.16 24 19.25 24 14V8L14 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 14l3 3 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Bank-grade security</h3>
+          <p>Your data is encrypted at rest and in transit. We never sell your information, and you can export or delete your records at any time. Your vehicle data is yours.</p>
+          <div class="feat-badges">
+            <span class="badge">256-bit encryption</span>
+            <span class="badge">SOC 2 Type II</span>
+            <span class="badge">GDPR compliant</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ HOW IT WORKS ═══ -->
+  <section class="how section" id="how">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Simple by design</div>
+        <h2 class="section-heading">Up and running in<br /><em>three steps.</em></h2>
+      </div>
+
+      <div class="steps">
+        <div class="step scroll-reveal">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Create your account</h3>
+            <p>Register with your email and add your vehicle using its VIN or manually enter the details. Takes under two minutes.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step scroll-reveal delay-1">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Import your history</h3>
+            <p>Upload existing service records and documents, or start fresh and log your next visit. We'll auto-fill what we can from your VIN.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step scroll-reveal delay-2">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Stay ahead</h3>
+            <p>Receive proactive alerts, access your records anywhere, and never lose track of your vehicle's health again.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRICING ═══ -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Pricing</div>
+        <h2 class="section-heading">Simple, honest pricing.<br /><em>No surprises.</em></h2>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="pricing-card scroll-reveal">
+          <div class="pricing-tier">Free</div>
+          <div class="pricing-price"><span class="price-num">$0</span><span class="price-per">/month</span></div>
+          <div class="pricing-desc">For the occasional driver who just wants the basics covered.</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> 1 vehicle</li>
+            <li><span class="check">✓</span> Vehicle profile &amp; VIN</li>
+            <li><span class="check">✓</span> Basic service log (10 entries)</li>
+            <li><span class="check">✓</span> 100 MB document storage</li>
+            <li class="muted"><span>—</span> Smart reminders</li>
+            <li class="muted"><span>—</span> Multiple vehicles</li>
+          </ul>
+          <a href="dashboard.html" class="btn btn-outline-full">Get started free</a>
+        </div>
+
+        <div class="pricing-card featured scroll-reveal delay-1">
+          <div class="pricing-popular">Most popular</div>
+          <div class="pricing-tier">Pro</div>
+          <div class="pricing-price"><span class="price-num">$8</span><span class="price-per">/month</span></div>
+          <div class="pricing-desc">For drivers who want full visibility and peace of mind.</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Up to 3 vehicles</li>
+            <li><span class="check">✓</span> Full service history</li>
+            <li><span class="check">✓</span> Smart reminders &amp; alerts</li>
+            <li><span class="check">✓</span> 5 GB document storage</li>
+            <li><span class="check">✓</span> Export to PDF</li>
+            <li class="muted"><span>—</span> Fleet management</li>
+          </ul>
+          <a href="dashboard.html" class="btn btn-primary-full">Start 14-day trial</a>
+        </div>
+
+        <div class="pricing-card scroll-reveal delay-2">
+          <div class="pricing-tier">Fleet</div>
+          <div class="pricing-price"><span class="price-num">$29</span><span class="price-per">/month</span></div>
+          <div class="pricing-desc">For businesses and families managing multiple vehicles.</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Unlimited vehicles</li>
+            <li><span class="check">✓</span> Full service history</li>
+            <li><span class="check">✓</span> Smart reminders &amp; alerts</li>
+            <li><span class="check">✓</span> 50 GB document storage</li>
+            <li><span class="check">✓</span> Export to PDF</li>
+            <li><span class="check">✓</span> Fleet dashboard &amp; reporting</li>
+          </ul>
+          <a href="dashboard.html" class="btn btn-outline-full">Contact sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">From our users</div>
+        <h2 class="section-heading">Drivers love it.</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card scroll-reveal">
+          <p class="testi-quote">"I used to keep paper records in my glovebox and inevitably lose them at every service visit. Nara completely changed that. Everything is there when I need it."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#C8965C;color:#1A1F2E;">JR</div>
+            <div><strong>James R.</strong><div class="testi-role">Toyota owner, Austin TX</div></div>
+          </div>
+        </div>
+        <div class="testi-card scroll-reveal delay-1">
+          <p class="testi-quote">"The service reminders alone are worth it. I nearly missed my registration renewal last year — now I get a heads up three weeks in advance."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#3A4468;color:#C8965C;">SK</div>
+            <div><strong>Sarah K.</strong><div class="testi-role">Fleet manager, Denver CO</div></div>
+          </div>
+        </div>
+        <div class="testi-card scroll-reveal delay-2">
+          <p class="testi-quote">"Sold my car recently and the buyer was impressed I had a full service history with receipts. Got an extra $1,200 above asking price because of it."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#2D3550;color:#E8C99A;">ML</div>
+            <div><strong>Marcus L.</strong><div class="testi-role">BMW owner, Chicago IL</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA BANNER ═══ -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner scroll-reveal">
+        <h2>Your vehicle deserves better records.</h2>
+        <p>Join 124,000 drivers who keep their vehicle history organized, secure, and accessible.</p>
+        <a href="dashboard.html" class="btn btn-cta-primary">Get started — it's free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">Na<span>ra</span></div>
+          <p>Your complete vehicle history,<br />secured and always with you.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <div class="footer-col-title">Product</div>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#">Changelog</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Legal</div>
+            <a href="#">Privacy policy</a>
+            <a href="#">Terms of service</a>
+            <a href="#">Security</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Nara Inc. All rights reserved.</span>
+        <span>Made with care for drivers everywhere.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
